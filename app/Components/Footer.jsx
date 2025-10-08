@@ -69,10 +69,8 @@ export default function Footer() {
                     <div>
                         <h4 className="text-sm font-semibold mb-3">Company</h4>
                         <ul className="space-y-2 text-sm">
-                            <li><Link href="#" className="text-gray-700 hover:text-green">About us</Link></li>
-                            <li><Link href="#" className="text-gray-700 hover:text-green">Careers</Link></li>
-                            <li><Link href="#" className="text-gray-700 hover:text-green">Blog</Link></li>
-                            <li><Link href="#" className="text-gray-700 hover:text-green">Press</Link></li>
+                            <li><Link href="/about" className="text-gray-700 hover:text-green">About us</Link></li>
+                            <li><Link href="/blog" className="text-gray-700 hover:text-green">Blog</Link></li>
                         </ul>
                     </div>
 
@@ -80,10 +78,12 @@ export default function Footer() {
                     <div>
                         <h4 className="text-sm font-semibold mb-3">Shop</h4>
                         <ul className="space-y-2 text-sm">
-                            <li><Link href="#" className="text-gray-700 hover:text-green">Dog Food</Link></li>
-                            <li><Link href="#" className="text-gray-700 hover:text-green">Cat Food</Link></li>
-                            <li><Link href="#" className="text-gray-700 hover:text-green">Toys</Link></li>
-                            <li><Link href="#" className="text-gray-700 hover:text-green">Accessories</Link></li>
+                            <li><Link href="/products#dog" className="text-gray-700 hover:text-green">Dog Food</Link></li>
+                            <li><Link href="/products#cat" className="text-gray-700 hover:text-green">Cat Food</Link></li>
+                            <li><Link href="/products#bird" className="text-gray-700 hover:text-green">Bird Food</Link></li>
+                            <li><Link href="/products#fish" className="text-gray-700 hover:text-green">Fish Food</Link></li>
+                            {/* <li><Link href="/products#bird" className="text-gray-700 hover:text-green">Toys</Link></li>
+                            <li><Link href="/products#fish" className="text-gray-700 hover:text-green">Accessories</Link></li> */}
                         </ul>
                     </div>
 
@@ -93,7 +93,7 @@ export default function Footer() {
                         <address className="not-italic text-sm text-gray-700">
                             <div>123 Pet Lane, Green City</div>
                             <div>Mon - Fri: 9:00 AM - 6:00 PM</div>
-                            <div className="mt-2">Email: <a href="mailto:hello@pawshub.com" className="hover:text-green">hello@pawshub.com</a></div>
+                            <div className="mt-2">Email: <a href="mailto:hello@pawshub.com" className="hover:text-green">demo@pawshub.com</a></div>
                         </address>
 
                         <form onSubmit={handleSubscribe} className="mt-4">

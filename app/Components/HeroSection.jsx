@@ -1,4 +1,5 @@
 import { Heart, Star } from 'lucide-react'
+import Link from 'next/link'
 import React from 'react'
 
 const HeroSection = () => {
@@ -26,9 +27,9 @@ const HeroSection = () => {
 
                         {/* CTA Buttons */}
                         <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-4">
-                            <button className="px-8 py-4 text-white font-semibold rounded-full hover:shadow-lg hover:opacity-90 transition-all duration-300 bg-green">
+                            <Link href={'/products'} className="px-8 py-4 text-white font-semibold rounded-full hover:shadow-lg hover:opacity-90 transition-all duration-300 bg-green">
                                 Shop Now
-                            </button>
+                            </Link>
                             <button className="px-8 py-4 border-2 font-semibold rounded-full hover:opacity-80 transition-all duration-300 bg-light text-green border-green">
                                 Learn More
                             </button>

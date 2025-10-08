@@ -1,6 +1,7 @@
 'use client'
 import React, { useState } from 'react';
 import { Heart, Users, Award, TrendingUp, CheckCircle, Sparkles, PawPrint } from 'lucide-react';
+import Link from 'next/link';
 
 export default function AboutUsSection() {
   const [activeTab, setActiveTab] = useState('mission');
@@ -78,10 +79,10 @@ export default function AboutUsSection() {
 
         {/* Decorative Paw Prints */}
         <div className="absolute top-10 left-10 opacity-20 hidden lg:block">
-          <PawPrint size={60} className='text-light'/>
+          <PawPrint size={60} className='text-light' />
         </div>
         <div className="absolute bottom-10 right-10 opacity-20 hidden lg:block">
-          <PawPrint size={80} className='text-light'/>
+          <PawPrint size={80} className='text-light' />
         </div>
       </div>
 
@@ -100,7 +101,7 @@ export default function AboutUsSection() {
                     className="w-14 h-14 rounded-2xl flex items-center justify-center mx-auto mb-4"
                     style={{ backgroundColor: stat.color }}
                   >
-                    <IconComponent size={28} className='text-black'/>
+                    <IconComponent size={28} className='text-black' />
                   </div>
                   <div className="text-3xl sm:text-4xl font-bold mb-2 text-green">
                     {stat.value}
@@ -131,10 +132,10 @@ export default function AboutUsSection() {
                 Building a Better World for
                 <span className='text-green'> Pets & Their Parents</span>
               </h2>
-              <p className="text-lg leading-relaxed text-black" style={{opacity: 0.8 }}>
+              <p className="text-lg leading-relaxed text-black" style={{ opacity: 0.8 }}>
                 Founded in 2018, PawsHub began with a simple mission: to provide pet parents with the highest quality products and exceptional service. What started as a small local shop has grown into a trusted name serving thousands of happy pets across the nation.
               </p>
-              <p className="text-lg leading-relaxed text-black" style={{opacity: 0.8 }}>
+              <p className="text-lg leading-relaxed text-black" style={{ opacity: 0.8 }}>
                 We believe that pets are family, and they deserve nothing but the best. That's why we carefully curate every product, partner with trusted brands, and maintain strict quality standards.
               </p>
 
@@ -172,9 +173,9 @@ export default function AboutUsSection() {
                 className="absolute -bottom-6 -left-6 rounded-2xl p-6 shadow-xl hidden lg:block"
                 style={{ backgroundColor: '#FAF6E9' }}
               >
-                <Award size={40} className='text-green'/>
+                <Award size={40} className='text-green' />
                 <div className="mt-2 font-bold text-black">Certified</div>
-                <div className="text-sm text-black" style={{opacity: 0.7 }}>Quality</div>
+                <div className="text-sm text-black" style={{ opacity: 0.7 }}>Quality</div>
               </div>
 
               {/* Decorative circles */}
@@ -196,7 +197,7 @@ export default function AboutUsSection() {
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-black">
               Our Core <span className='text-green'>Values</span>
             </h2>
-            <p className="text-lg max-w-2xl mx-auto text-black" style={{opacity: 0.8 }}>
+            <p className="text-lg max-w-2xl mx-auto text-black" style={{ opacity: 0.8 }}>
               These principles guide everything we do at PawsHub
             </p>
           </div>
@@ -301,24 +302,28 @@ export default function AboutUsSection() {
             Experience the PawsHub difference and give your pets the care they deserve
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button
-              className="px-8 py-4 rounded-full bg-green text-light font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl"
-            >
-              Start Shopping
-            </button>
-            <button
-              className="px-8 py-4 border-light text-light bg-transparent rounded-full font-semibold border-2 transition-all duration-300 hover:scale-105"
-              onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = '#FFFDF6';
-                e.currentTarget.style.color = '#A0C878';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = 'transparent';
-                e.currentTarget.style.color = '#FFFDF6';
-              }}
-            >
-              Contact Us
-            </button>
+            <Link href={'/products'}>
+              <button
+                className="px-8 py-4 rounded-full bg-green text-light font-semibold transition-all duration-300 hover:scale-105 hover:shadow-xl"
+              >
+                Start Shopping
+              </button>
+            </Link>
+            <Link href={'/contactus'}>
+              <button
+                className="px-8 py-4 border-light text-light bg-transparent rounded-full font-semibold border-2 transition-all duration-300 hover:scale-105"
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = '#FFFDF6';
+                  e.currentTarget.style.color = '#A0C878';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = 'transparent';
+                  e.currentTarget.style.color = '#FFFDF6';
+                }}
+              >
+                Contact Us
+              </button>
+            </Link>
           </div>
         </div>
       </div>

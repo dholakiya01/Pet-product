@@ -49,7 +49,7 @@ export default function ProductsPage() {
           const isExpanded = expandedCategories[category.id];
 
           return (
-            <div key={category.id} className="mb-16">
+            <div id={category.id} key={category.id} className="mb-16">
               {/* Category Header */}
               <div className="flex items-center justify-between mb-8">
                 <div className="flex items-center gap-4">
@@ -71,7 +71,7 @@ export default function ProductsPage() {
               {/* Products Grid */}
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
                 {visibleProducts.map((product, index) => (
-                  <div
+                  <div id={product.id}
                     key={product.id}
                     className="group bg-cream relative rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2"
                     style={{ 

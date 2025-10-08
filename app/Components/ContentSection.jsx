@@ -1,8 +1,10 @@
 'use client'
 import React, { useState, useEffect } from 'react';
 import { Heart, Shield, Truck, Award, Sparkles, CheckCircle2 } from 'lucide-react';
+import { useRouter } from 'next/navigation';
 
 export default function ContentSection() {
+  const router = useRouter();
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
@@ -134,7 +136,7 @@ export default function ContentSection() {
               ))}
             </div>
 
-            <button 
+            <button onClick={()=>router.push('/about')} 
               className="mt-6 px-8 py-4 bg-green text-white font-semibold rounded-full hover:shadow-xl transition-all duration-300 hover:scale-105"
             >
               Learn More About Us

@@ -1,9 +1,12 @@
 'use client'
 import React from 'react';
-import { Dog, Rabbit, Cat, Bird, ArrowRight } from 'lucide-react';
+import { Dog, Rabbit, Cat, Bird, ArrowRight, Fish } from 'lucide-react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 
 export default function ExploreByCategorySection() {
+    const router = useRouter();
+    
     const categories = [
         {
             id: 1,
@@ -14,20 +17,20 @@ export default function ExploreByCategorySection() {
             hoverColor: '#d4e38d'
         },
         {
-            id: 2,
-            name: 'Rabbit',
-            items: 4,
-            icon: Rabbit,
-            bgColor: '#FFE4B5',
-            hoverColor: '#ffd9a0'
-        },
-        {
             id: 3,
             name: 'Cat',
             items: 8,
             icon: Cat,
             bgColor: '#FFD4C4',
             hoverColor: '#ffc4b0'
+        },
+        {
+            id: 2,
+            name: 'Fish',
+            items: 4,
+            icon: Fish,
+            bgColor: '#FFE4B5',
+            hoverColor: '#ffd9a0'
         },
         {
             id: 4,
@@ -72,7 +75,7 @@ export default function ExploreByCategorySection() {
                     {categories.map((category) => {
                         const IconComponent = category.icon;
                         return (
-                            <div
+                            <div id={category.name.toLocaleLowerCase()}
                                 key={category.id}
                                 className="group relative rounded-3xl p-6 sm:p-8 cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-xl"
                                 style={{ backgroundColor: category.bgColor }}
@@ -82,6 +85,7 @@ export default function ExploreByCategorySection() {
                                 onMouseLeave={(e) => {
                                     e.currentTarget.style.backgroundColor = category.bgColor;
                                 }}
+                                onClick={()=>router.push(`/products#${category.name.toLocaleLowerCase()}`)}
                             >
                                 {/* Icon Container */}
                                 <div className="mb-4 sm:mb-6">
